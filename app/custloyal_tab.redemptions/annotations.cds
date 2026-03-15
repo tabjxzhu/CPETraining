@@ -1,0 +1,1 @@
+using custloyal_tabSrv as service from '../../srv/service';
